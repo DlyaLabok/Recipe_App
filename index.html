@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe Finder</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <header class="top-header">
+        <div class="search-wrapper">
+          <input
+            type="text"
+            id="search-term"
+            placeholder="Search for a meal..."
+          />
+          <button id="search" class="search-btn">
+            <i class="fas fa-search"></i>
+          </button>
+        </div>
+      </header>
+
+      <div class="favorites-panel" id="fav-panel">
+        <h3>Your Cookbook</h3>
+        <ul class="fav-list" id="fav-meals"></ul>
+      </div>
+
+      <div class="meals-grid" id="meals"></div>
+    </div>
+
+    <div class="popup-overlay hidden" id="meal-popup">
+      <div class="popup-content">
+        <div class="popup-header">
+          <button id="close-popup" class="close-btn">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <div class="meal-details" id="meal-info"></div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
